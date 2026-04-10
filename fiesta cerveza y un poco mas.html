@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiesta Cerveza y un Poco Más</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff00ff, #00ffff);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            background: linear-gradient(to bottom, #7a00ff, #00ccff);
+            border: 5px solid #ff00ff;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            overflow: hidden;
+        }
+
+        /* Estrellas decorativas */
+        .star {
+            position: absolute;
+            color: white;
+            font-size: 24px;
+            text-shadow: 0 0 10px #fff;
+        }
+
+        h1 {
+            color: #ffff00;
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 0px #000;
+            font-weight: bold;
+        }
+
+        .main-title {
+            font-size: 5em;
+            font-weight: 900;
+            line-height: 0.9;
+            margin: 20px 0;
+            background: linear-gradient(to bottom, #ff00ff, #fff, #00ffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(4px 4px 2px #000);
+            text-transform: lowercase;
+        }
+
+        .description {
+            color: #ffff00;
+            font-size: 14px;
+            line-height: 1.4;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: justify;
+            padding: 10px;
+        }
+
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 10px 40px;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 10px;
+            border: 2px solid #000;
+            transition: transform 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+        }
+
+        .btn-yellow { background-color: #ffff00; color: #000; }
+        .btn-red { background-color: #ff0000; color: #fff; }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <span class="star" style="top:10%; left:5%;">?</span>
+        <span class="star" style="top:40%; right:5%;">?</span>
+        <span class="star" style="bottom:20%; left:2%;">?</span>
+
+        <h1>Fiesta cerveza y un poco mas</h1>
+
+        <div class="description">
+            No hace falta más que eso: unos tragos bien merecidos, la compañía perfecta y un ambiente donde la fiesta no termina. 
+            Deja atrás las preocupaciones del día a día y ven a formar parte de esto. Hay quien llega temprano para tomar el 
+            asiento más cómodo, otros llegan cuando la fiesta está en pleno apogeo, pero todos tenemos un solo objetivo: 
+            disfrutar del momento, compartir risas y dejar que la noche fluya como la espuma de una buena jarra. 
+            Aquí encontrarás desde juegos sencillos para romper el hielo hasta sesiones de karaoke donde nadie se queda callado. 
+            Te esperamos en el lugar donde la única cosa que importa es la fiesta, la cerveza y un poco más.
+        </div>
+
+        <div class="main-title">
+            fiesta<br>
+            cerveza<br>
+            poco mas
+        </div>
+
+        <nav class="nav-buttons">
+            <a href="file:///C|/Users/USUARIO/crm/administrar inicio/pagina principal.html" class="btn btn-yellow">inicio</a>
+            <a href="foro.html" class="btn btn-red">Foro</a>
+            <a href="biografia.html" class="btn btn-red">Biografía</a>        </nav>
+    </div>
+
+</body>
+</html>
